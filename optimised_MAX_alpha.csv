@@ -1,0 +1,11 @@
+solvent,promoter,temperature_C,concentration_M,stoichiometry_ratio,alpha_predicted,delta_solvent,delta_promoter,delta_temp,delta_conc,delta_stoich
+DCM/DMF,NIS_TfOH,0.0,0.247,1.0,71.28,16.0,20.6,7.1,9.4,0.0
+DCM/DMF,NIS_TfOH,-6.0,0.308,1.0,71.04,16.0,20.6,6.86,9.4,0.0
+DCM/DMF,NIS_TfOH,-16.0,0.308,1.0,70.64,16.0,20.6,6.46,9.4,0.0
+DCM/DMF,NIS_TfOH,6.0,0.308,1.0,69.48,16.0,20.6,5.3,9.4,0.0
+DCM/DMF,NIS_TfOH,-26.0,0.247,1.515,68.59,16.0,20.6,4.41,9.4,0.0
+DCM/DMF,TolSCl_AgOTf,0.0,0.247,1.0,68.48,16.0,17.8,7.1,9.4,0.0
+DCM/p-Dioxane,NIS_TfOH,0.0,0.308,1.515,68.38000000000001,13.1,20.6,7.1,9.4,0.0
+DCM/DMF,TolSCl_AgOTf,-6.0,0.308,1.0,68.24000000000001,16.0,17.8,6.86,9.4,0.0
+DCM/p-Dioxane,NIS_TfOH,-6.0,0.308,1.515,68.14,13.1,20.6,6.86,9.4,0.0
+DCM/DMF,TolSCl_AgOTf,-16.0,0.247,1.515,67.84,16.0,17.8,6.46,9.4,0.0
